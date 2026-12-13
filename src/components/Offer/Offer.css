@@ -1,0 +1,49 @@
+.offer{
+    width: 1140;
+    height: 70vh;
+    display: flex;
+    margin: auto;
+    padding: 10px 100px;
+    margin-bottom: 150px;
+    margin-top: 600px;
+    background: linear-gradient(180deg,#fa9090 0%, #e8cfcf 40%);
+}
+.offer-left{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.offer-left h1{
+    color: #171717;
+    font-size: 80px;
+    font-weight: 600px;
+}
+.offer-left p{
+    color: #171717;
+    font-size: 22px;
+    font-weight: 600px;
+}
+.offer-left button{
+    width: 282px;
+    height: 70px;
+    border-radius: 35px;
+    background-color: red;
+    border: none;
+    color: white;
+    font-size: 22px;
+    font-weight: 500;
+    margin-top: 30px;
+    cursor: pointer;
+}
+.offer-right{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 50px;
+}
+.offer-right img{
+    height: 70vh;
+    margin-bottom: 50px;
+}
